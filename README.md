@@ -1,54 +1,61 @@
+
 # WEB1 Certification Preparation
 
-A structured learning and practical preparation repository for the TryHackMe WEB1 certification.
+My personal study repository for preparing for the TryHackMe WEB1 certification.
+
+This repository documents my learning journey, practical exercises, vulnerability research, and progress toward the certification.
 
 ## Objectives
 
-- Build strong web application security foundations.
-- Understand vulnerability classes and their root causes.
-- Practise identifying and exploiting vulnerabilities in authorized labs.
-- Develop independent problem-solving and debugging skills.
-- Track progress and identify knowledge gaps before the exam.
-
-## Study Method
-
-Each topic should include:
-
-1. **Theory** — concepts, mechanisms, and explanations.
-2. **Practical work** — labs, testing methodology, and evidence.
-3. **Independent assessment** — what I can solve without walkthroughs.
-4. **Knowledge gaps** — concepts or techniques that need more work.
-5. **Revision** — important takeaways and common mistakes.
+- Understand web application security vulnerabilities.
+- Complete the relevant TryHackMe training modules.
+- Develop independent vulnerability discovery and exploitation skills.
+- Practice writing professional vulnerability reports.
+- Document mistakes, knowledge gaps, and lessons learned.
+- Explore advanced web security topics beyond the certification.
 
 ## Repository Structure
 
 | Directory | Purpose |
 |---|---|
-| `01-Authentication` | Authentication concepts and vulnerabilities |
-| `02-Session-Management` | Sessions, cookies, and related attacks |
-| `03-Access-Control` | Authorization and access control |
-| `04-Injection` | Injection vulnerabilities |
-| `05-Server-Side-Attacks` | Server-side vulnerability classes |
-| `06-Client-Side-Attacks` | Browser-side vulnerability classes |
-| `07-Advanced-Web-Attacks` | Advanced web security topics |
-| `08-Framework-Security` | Framework-specific security |
-| `Practical-Labs` | Lab records and practical exercises |
-| `Revision` | Revision notes and summaries |
-| `Mock-Assessments` | Timed practice and self-assessments |
-| `Resources` | Useful documentation and references |
+| `WEB1-Path/` | Notes and room write-ups organized by training module |
+| `Practical-Labs/` | Independent practical exercises |
+| `Personal-Research/` | Additional security research and experiments |
+| `Mock-Assessments/` | Exam-style practice |
+| `Reports/` | Professional vulnerability reports |
+| `Revision/` | Revision notes and summaries |
+| `Resources/` | Learning resources and documentation templates |
 
-> Module coverage will be adjusted to match the official WEB1 syllabus.
+## Documentation
 
-## Existing Learning Archive
+Every TryHackMe room write-up should document:
 
-My general web security and PortSwigger lab archive:
+- Learning objectives and technical concepts
+- Reconnaissance and testing methodology
+- Exploitation steps and evidence
+- Vulnerability root cause
+- Remediation
+- Problems encountered and lessons learned
+- Level of independence during the exercise
 
-[WebSecurity](https://github.com/enamulhaque0448/WebSecurity)
+Write-ups use the template in:
 
-## Progress
+`Resources/Templates/room-writeup-template.md`
 
-See [Progress Tracker](progress-tracker.md) and [Syllabus Checklist](syllabus-checklist.md).
+## Progress Tracking
 
-## Ethical Practice
+- [Progress Tracker](progress-tracker.md)
+- [Syllabus Checklist](syllabus-checklist.md)
+- [Study Log](study-log.md)
 
-All testing is performed in authorized labs, intentionally vulnerable applications, or systems where I have explicit permission.
+## Beyond the Certification
+
+This repository will also contain independent research, advanced web security practice, and personal projects that extend beyond the WEB1 syllabus.
+
+## Ethical Use
+
+All practical testing is performed in authorized labs, intentionally vulnerable applications, or systems for which I have explicit permission.
+
+---
+
+**Purpose:** Learn, practice, document, and develop independent web application security skills.

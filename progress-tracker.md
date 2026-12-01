@@ -1,53 +1,67 @@
-# WEB1 Progress Tracker
 
-## Preparation Overview
+# WEB1 Preparation Progress Tracker
 
-| Item | Details |
-|---|---|
-| Certification | TryHackMe WEB1 |
-| Preparation period | December 2026 � July 2027 |
-| Weekly target | 10+ hours |
-| Status | In progress |
+**Target preparation period:** December 2026 – July 2027  
+**Weekly study target:** 10+ hours  
+**Certification:** TryHackMe WEB1
 
-## Topic Progress
+## 1. Training Module Progress
 
-| Topic | Theory | Practical | Independent Solving | Status |
+| Module | Studied | Labs Completed | Independent Solving | Status |
 |---|---|---|---|---|
-| Authentication | Not started | Not started | Not tested | Pending |
-| Session Management | Not started | Not started | Not tested | Pending |
-| Access Control | Not started | Not started | Not tested | Pending |
-| Injection | Not started | Not started | Not tested | Pending |
-| Server-Side Attacks | Not started | Not started | Not tested | Pending |
-| Client-Side Attacks | Not started | Not started | Not tested | Pending |
-| Advanced Web Attacks | Not started | Not started | Not tested | Pending |
-| Framework Security | Not started | Not started | Not tested | Pending |
+| Authentication | 0% | 0 | 0 | Not Started |
+| Injection | 0% | 0 | 0 | Not Started |
+| Advanced Server-Side | 0% | 0 | 0 | Not Started |
+| Advanced Client-Side | 0% | 0 | 0 | Not Started |
+| HTTP Request Smuggling | 0% | 0 | 0 | Not Started |
+| Web Frameworks | 0% | 0 | 0 | Not Started |
 
-## Status Definitions
+## 2. Practical Skills
 
-- Not started
-- Learning
-- Practising
-- Needs revision
-- Independently competent
-- Completed
+| Skill | Confidence (1–5) | Evidence / Notes |
+|---|---:|---|
+| HTTP request analysis | | |
+| Burp Suite usage | | |
+| Reconnaissance | | |
+| Vulnerability identification | | |
+| Exploitation methodology | | |
+| Source-code analysis | | |
+| Debugging | | |
+| Vulnerability reporting | | |
 
-## Weekly Review
+## 3. Independent-Solving Record
 
-For each week, record:
+| Date | Room / Lab | Vulnerability | Independence Level | Knowledge Gap |
+|---|---|---|---|---|
+| | | | | |
 
-- Hours studied:
-- Topics covered:
-- Labs completed:
-- Labs solved independently:
-- Problems encountered:
-- Weak areas:
-- Next week's priorities:
+Independence levels:
+- Independent
+- Minor hints
+- Guided
+- Walkthrough
 
-## Readiness Assessment
+## 4. Exam Readiness
 
-- [ ] Can explain core concepts without notes.
-- [ ] Can identify vulnerabilities independently.
-- [ ] Can investigate unfamiliar application behavior.
-- [ ] Can exploit relevant lab vulnerabilities without walkthroughs.
-- [ ] Can explain impact and remediation.
-- [ ] Have completed timed mock assessments.
+| Exam Section | Weight | Preparation Status |
+|---|---:|---|
+| Blackbox | 20% | Not Started |
+| Whitebox | 20% | Not Started |
+| Greybox | 60% | Not Started |
+
+## 5. Weekly Study Hours
+
+| Week | Planned Hours | Actual Hours | Notes |
+|---|---:|---:|---|
+| | 10 | | |
+
+## 6. Personal Milestones
+
+- [ ] Complete all relevant training modules
+- [ ] Practise vulnerabilities independently
+- [ ] Complete practical assessments
+- [ ] Practise source-code review
+- [ ] Write professional vulnerability reports
+- [ ] Complete mock assessments
+- [ ] Review and address knowledge gaps
+- [ ] Become exam-ready
